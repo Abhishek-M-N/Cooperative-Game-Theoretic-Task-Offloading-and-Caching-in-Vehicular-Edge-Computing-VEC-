@@ -1,0 +1,2 @@
+# Cooperative-Game-Theoretic-Task-Offloading-and-Caching-in-Vehicular-Edge-Computing-VEC-
+Cooperative Game-Theoretic Approach  Vehicles form coalitions to share computing resources and cache content, optimizing collective performance through strategic cooperation.  Coalition Formation with Shapley Payoff  Fair resource allocation using Shapley value ensures equitable distribution of benefits among  members based on their contributions.
